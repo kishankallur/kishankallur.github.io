@@ -1075,3 +1075,35 @@ footer {
         display: none;
     }
 }
+
+/* ===== LOGO SIZE FIX ===== */
+
+/* IISc experience logo */
+.experience-icon {
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+/* Education institution logos */
+.education-logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+/* Actual images inside logo containers */
+.education-logo img,
+.experience-icon img {
+    width: 42px;
+    height: 42px;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+    padding: 3px;
+}
