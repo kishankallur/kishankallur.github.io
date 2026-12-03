@@ -1,327 +1,199 @@
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-
 html {
     scroll-behavior: smooth;
 }
 
-
 body {
-
     background: #0d1117;
-
     color: #f0f6fc;
-
-    font-family:
-        -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Helvetica,
-        Arial,
-        sans-serif;
-
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                 Helvetica, Arial, sans-serif;
     line-height: 1.6;
 }
 
-
-/* =====================================================
+/* =========================================
    NAVBAR
-===================================================== */
+========================================= */
 
 .navbar {
-
     position: sticky;
-
     top: 0;
-
     z-index: 1000;
-
     background: rgba(13, 17, 23, 0.96);
-
     border-bottom: 1px solid #21262d;
-
     backdrop-filter: blur(12px);
 }
 
-
 .nav-container {
-
     max-width: 1150px;
-
     height: 68px;
-
     margin: auto;
-
     padding: 0 25px;
-
     display: flex;
-
     align-items: center;
-
     gap: 25px;
 }
 
-
 .brand {
-
     color: #f0f6fc;
-
     text-decoration: none;
-
     font-size: 17px;
-
     font-weight: 700;
-
     margin-right: auto;
-
     letter-spacing: -0.3px;
 }
 
-
 .nav-container nav {
-
     display: flex;
-
     gap: 3px;
 }
 
-
 .nav-container nav a {
-
     color: #8b949e;
-
     text-decoration: none;
-
     padding: 8px 12px;
-
     border-radius: 20px;
-
     font-size: 14px;
-
     transition: 0.2s;
 }
-
 
 .nav-container nav a:hover {
-
     color: #f0f6fc;
-
     background: #161b22;
 }
 
-
 .linkedin-top {
-
     color: #c9d1d9;
-
     text-decoration: none;
-
     border: 1px solid #30363d;
-
     padding: 7px 14px;
-
     border-radius: 20px;
-
     font-size: 13px;
-
     transition: 0.2s;
 }
 
-
 .linkedin-top:hover {
-
     color: #58a6ff;
-
     border-color: #58a6ff;
-
     background: #161b22;
 }
 
-
-/* =====================================================
-   HERO
-===================================================== */
+/* =========================================
+   HERO SECTION
+========================================= */
 
 .hero-section {
-
     max-width: 1150px;
-
     margin: auto;
-
     padding: 55px 25px 45px;
 }
 
-
 .hero-card {
-
     min-height: 390px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #161b22,
-            #111820
-        );
-
+    background: linear-gradient(135deg, #161b22, #111820);
     border: 1px solid #30363d;
-
     border-radius: 22px;
-
     padding: 48px;
-
     display: grid;
-
     grid-template-columns: 1fr 320px;
-
     align-items: center;
-
     gap: 45px;
-
-    box-shadow:
-        0 20px 50px rgba(0, 0, 0, 0.2);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
 }
-
 
 .small-label,
 .section-label {
-
     color: #79c0ff;
-
     font-family: monospace;
-
     font-size: 12px;
-
     letter-spacing: 2px;
 }
 
-
 .small-label {
-
     margin-bottom: 10px;
 }
 
-
 .hero-text h1 {
-
     font-size: 44px;
-
     letter-spacing: -1.8px;
-
     margin-bottom: 5px;
 }
 
-
 .hero-text h2 {
-
     color: #9db5ce;
-
     font-size: 20px;
-
     font-weight: 500;
-
     margin-bottom: 20px;
 }
 
-
 .hero-text p {
-
     color: #8b949e;
-
     font-size: 16px;
-
     max-width: 700px;
-
     margin-bottom: 15px;
 }
 
-
 .hero-text .hero-description {
-
     color: #c9d1d9;
-
     font-size: 17px;
 }
 
-
-/* =====================================================
+/* =========================================
    SOCIAL BUTTONS
-===================================================== */
+========================================= */
 
 .social-buttons {
-
     display: flex;
-
     gap: 12px;
-
     margin-top: 25px;
-
     flex-wrap: wrap;
 }
 
-
 .social-button {
-
     display: inline-flex;
-
     align-items: center;
-
     gap: 8px;
-
     color: #f0f6fc;
-
     text-decoration: none;
-
     border: 1px solid #30363d;
-
     background: transparent;
-
     padding: 10px 18px;
-
     border-radius: 10px;
-
     font-size: 14px;
-
     transition: 0.2s;
 }
 
-
 .social-button:hover {
-
     border-color: #58a6ff;
-
     color: #58a6ff;
-
     background: #161b22;
-
     transform: translateY(-2px);
 }
 
-
 .github-icon {
-
     color: #f0f6fc;
-
     font-size: 11px;
 }
 
-
 .linkedin-icon {
-
     color: #58a6ff;
-
     font-weight: 800;
-
     font-size: 16px;
 }
 
-
-/* =====================================================
-   VLSI CHIP
-===================================================== */
+/* =========================================
+   PROFILE PHOTO
+========================================= */
 
 .profile-area {
     display: flex;
@@ -332,778 +204,480 @@ body {
 .profile-photo {
     width: 250px;
     height: 250px;
-  
-
     object-fit: cover;
     object-position: center 20%;
-
     border-radius: 50%;
-
     border: 3px solid #58a6ff;
-
-    box-shadow:
-        0 0 0 8px rgba(88, 166, 255, 0.08),
-        0 0 45px rgba(88, 166, 255, 0.20);
-
+    box-shadow: 0 0 0 8px rgba(88, 166, 255, 0.08),
+                0 0 45px rgba(88, 166, 255, 0.20);
     transition: 0.3s;
 }
 
 .profile-photo:hover {
     transform: scale(1.03);
-
-    box-shadow:
-        0 0 0 8px rgba(88, 166, 255, 0.12),
-        0 0 60px rgba(88, 166, 255, 0.30);
+    box-shadow: 0 0 0 8px rgba(88, 166, 255, 0.12),
+                0 0 60px rgba(88, 166, 255, 0.30);
 }
 
-/* =====================================================
-   SECTIONS
-===================================================== */
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
 
 .section {
-
     max-width: 1150px;
-
     margin: auto;
-
     padding: 45px 25px;
 }
 
-
 .section-label {
-
     margin-bottom: 18px;
 }
 
-
-/* =====================================================
+/* =========================================
    PROJECTS
-===================================================== */
+========================================= */
 
 .project-grid {
-
     display: grid;
-
-    grid-template-columns:
-        repeat(4, 1fr);
-
+    grid-template-columns: repeat(4, 1fr);
     gap: 15px;
 }
 
-
 .project-card {
-
     background: #161b22;
-
     border: 1px solid #30363d;
-
     border-radius: 15px;
-
     padding: 20px;
-
     min-height: 290px;
-
     transition: 0.25s;
 }
 
-
 .project-card:hover {
-
     transform: translateY(-5px);
-
     border-color: #58a6ff;
-
-    box-shadow:
-        0 12px 30px rgba(0, 0, 0, 0.25);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
-
 .project-number {
-
     color: #58a6ff;
-
     font-family: monospace;
-
     font-size: 12px;
-
     margin-bottom: 12px;
 }
 
-
 .project-card h3 {
-
     font-size: 18px;
-
     line-height: 1.35;
-
     margin-bottom: 13px;
 }
 
-
 .project-card p {
-
     color: #8b949e;
-
     font-size: 13px;
-
     margin-bottom: 12px;
 }
 
-
-/* =====================================================
+/* =========================================
    TAGS
-===================================================== */
+========================================= */
 
 .tags,
 .skill-tags {
-
     display: flex;
-
     flex-wrap: wrap;
-
     gap: 6px;
-
     margin-top: 15px;
 }
-
 
 .tags span,
 .skill-tags span {
-
     color: #c9d1d9;
-
     background: #0d1117;
-
     border: 1px solid #30363d;
-
     padding: 4px 9px;
-
     border-radius: 20px;
-
     font-size: 11px;
 }
 
-
-/* =====================================================
+/* =========================================
    EXPERIENCE
-===================================================== */
+========================================= */
 
 .experience-grid {
-
     display: grid;
-
     grid-template-columns: 1fr;
 }
 
-
 .experience-card {
-
     background: #161b22;
-
     border: 1px solid #30363d;
-
     border-radius: 16px;
-
     padding: 28px;
-
     display: flex;
-
     gap: 25px;
 }
 
-
 .experience-card:hover {
-
     border-color: #58a6ff;
 }
 
-
 .experience-icon {
-
-    width: 65px;
-
-    height: 65px;
-
-    flex-shrink: 0;
-
-    border-radius: 12px;
-
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    flex: 0 0 50px;
+    border-radius: 10px;
     background: #f0f6fc;
-
-    color: #111820;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
-    font-weight: 800;
-
-    font-size: 15px;
+    overflow: hidden;
 }
 
-
 .experience-content h2 {
-
     font-size: 22px;
-
     margin-bottom: 3px;
 }
 
-
 .experience-content h3 {
-
     color: #9db5ce;
-
     font-size: 17px;
 }
 
-
 .date {
-
     color: #79c0ff;
-
     font-size: 14px;
-
     margin-top: 5px;
 }
 
-
 .location {
-
     color: #8b949e;
-
     font-size: 13px;
-
     margin-bottom: 20px;
 }
 
-
 .experience-content ul {
-
     padding-left: 20px;
 }
 
-
 .experience-content li {
-
     color: #c9d1d9;
-
     font-size: 14px;
-
     margin-bottom: 10px;
 }
 
-
-/* =====================================================
+/* =========================================
    SKILLS
-===================================================== */
+========================================= */
 
 .skills-container {
-
     display: grid;
-
-    grid-template-columns:
-        repeat(2, 1fr);
-
+    grid-template-columns: repeat(2, 1fr);
     gap: 15px;
 }
 
-
 .skill-category {
-
     background: #161b22;
-
     border: 1px solid #30363d;
-
     border-radius: 15px;
-
     padding: 22px;
 }
 
-
 .skill-category:hover {
-
     border-color: #58a6ff;
 }
 
-
 .skill-category h3 {
-
     font-size: 17px;
-
     margin-bottom: 10px;
 }
 
-
 .skill-tags span {
-
     font-size: 12px;
-
     padding: 6px 11px;
-
     background: #0d1117;
 }
 
-
-/* =====================================================
+/* =========================================
    EDUCATION
-===================================================== */
+========================================= */
 
 .education-card {
-
     background: #161b22;
-
     border: 1px solid #30363d;
-
     border-radius: 15px;
-
     padding: 24px;
-
     margin-bottom: 13px;
-
     display: flex;
-
     align-items: center;
-
     justify-content: space-between;
 }
 
-
 .education-card:hover {
-
     border-color: #58a6ff;
 }
 
-
 .education-main {
-
     display: flex;
-
     align-items: center;
-
     gap: 18px;
 }
 
-
 .education-logo {
-
-    width: 55px;
-
-    height: 55px;
-
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    flex: 0 0 45px;
     border-radius: 10px;
-
     background: #eef2ff;
-
-    color: #303f9f;
-
     display: flex;
-
     align-items: center;
-
     justify-content: center;
-
-    font-size: 22px;
-
-    font-weight: 800;
+    overflow: hidden;
 }
-
 
 .education-logo.school {
-
     background: #21262d;
-
-    color: #79c0ff;
 }
 
-
 .education-card h2 {
-
     font-size: 18px;
 }
 
-
 .education-card h3 {
-
     color: #9db5ce;
-
     font-size: 15px;
-
     font-weight: 500;
 }
 
-
 .education-card p {
-
     color: #8b949e;
-
     font-size: 14px;
 }
 
-
 .current-badge {
-
     color: #79c0ff;
-
     border: 1px solid #30363d;
-
     padding: 6px 12px;
-
     border-radius: 20px;
-
     font-size: 12px;
 }
 
-
 .education-card.secondary {
-
     max-width: 800px;
 }
 
-
-/* =====================================================
-   CERTIFICATIONS
-===================================================== */
-
-.certification-grid {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 15px;
-}
-
-
-.certification-card {
-
-    background: #161b22;
-
-    border: 1px solid #30363d;
-
-    border-radius: 15px;
-
-    padding: 22px;
-
-    display: flex;
-
-    gap: 15px;
-
-    min-height: 180px;
-
-    transition: 0.2s;
-}
-
-
-.certification-card:hover {
-
-    border-color: #58a6ff;
-
-    transform: translateY(-3px);
-}
-
-
-.cert-logo {
-
-    width: 48px;
-
-    height: 48px;
-
-    flex-shrink: 0;
-
-    border-radius: 8px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    font-size: 20px;
-
-    font-weight: 800;
-}
-
-
-.microsoft {
-
-    background: #f2f2f2;
-
-    color: #107c10;
-}
-
-
-.cisco {
-
-    background: #08243d;
-
-    color: #ffffff;
-}
-
-
-.certification-card h3 {
-
-    font-size: 15px;
-
-    line-height: 1.4;
-}
-
-
-.certification-card p {
-
-    color: #8b949e;
-
-    font-size: 13px;
-}
-
-
-.issued {
-
-    margin-top: 5px;
-}
-
-
-.credential {
-
-    display: inline-block;
-
-    margin-top: 15px;
-
-    color: #58a6ff;
-
-    text-decoration: none;
-
-    font-size: 12px;
-}
-
-
-.credential:hover {
-
-    text-decoration: underline;
-}
-
-
-/* =====================================================
-   CONTACT
-===================================================== */
-
-.contact-section {
-
-    max-width: 900px;
-
-    margin: auto;
-
-    padding: 100px 25px;
-
-    text-align: center;
-}
-
-
-.contact-section h2 {
-
-    font-size: 38px;
-
-    line-height: 1.2;
-
-    margin-bottom: 15px;
-}
-
-
-.contact-section h2 span {
-
-    color: #58a6ff;
-}
-
-
-.contact-section p {
-
-    color: #8b949e;
-
-    font-size: 16px;
-}
-
-
-.contact-section .social-buttons {
-
-    justify-content: center;
-}
-
-
-/* =====================================================
-   FOOTER
-===================================================== */
-
-footer {
-
-    max-width: 1150px;
-
-    margin: auto;
-
-    border-top: 1px solid #21262d;
-
-    padding: 25px;
-
-    display: flex;
-
-    justify-content: space-between;
-
-    color: #6e7681;
-
-    font-size: 12px;
-}
-
-
-/* =====================================================
-   RESPONSIVE
-===================================================== */
-
-@media (max-width: 1000px) {
-
-    .nav-container nav {
-
-        display: none;
-    }
-
-
-    .hero-card {
-
-        grid-template-columns: 1fr;
-
-        text-align: center;
-    }
-
-
-    .hero-text p {
-
-        margin-left: auto;
-
-        margin-right: auto;
-    }
-
-
-    .social-buttons {
-
-        justify-content: center;
-    }
-
-
-    .project-grid {
-
-        grid-template-columns: 1fr 1fr;
-    }
-
-
-    .certification-grid {
-
-        grid-template-columns: 1fr;
-    }
-}
-
-
-@media (max-width: 650px) {
-
-    .hero-section {
-
-        padding-top: 30px;
-    }
-
-
-    .hero-card {
-
-        padding: 30px 22px;
-    }
-
-
-    .hero-text h1 {
-
-        font-size: 32px;
-    }
-
-
-    .hero-text h2 {
-
-        font-size: 17px;
-    }
-
-
-    .chip-circle {
-
-        width: 200px;
-
-        height: 200px;
-    }
-
-
-    .project-grid,
-    .skills-container {
-
-        grid-template-columns: 1fr;
-    }
-
-
-    .experience-card {
-
-        flex-direction: column;
-    }
-
-
-    .education-card {
-
-        align-items: flex-start;
-    }
-
-
-    .current-badge {
-
-        display: none;
-    }
-
-
-    footer {
-
-        flex-direction: column;
-
-        gap: 8px;
-    }
-
-
-    .linkedin-top {
-
-        display: none;
-    }
-}
-
-/* ===== LOGO SIZE FIX ===== */
-
-/* IISc experience logo */
-.experience-icon {
-    width: 52px;
-    height: 52px;
-    min-width: 52px;
-    flex-shrink: 0;
-    overflow: hidden;
-}
-
-/* Education institution logos */
-.education-logo {
-    width: 48px;
-    height: 48px;
-    min-width: 48px;
-    flex-shrink: 0;
-    overflow: hidden;
-}
-
-/* Actual images inside logo containers */
-.education-logo img,
-.experience-icon img {
-    width: 42px;
-    height: 42px;
+/* =========================================
+   INSTITUTION LOGO IMAGES
+========================================= */
+
+.experience-icon img,
+.education-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
-    display: block;
-    padding: 3px;
+    padding: 5px;
+}
+
+/* =========================================
+   CERTIFICATIONS
+========================================= */
+
+.certification-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.certification-card {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 15px;
+    padding: 22px;
+    display: flex;
+    gap: 15px;
+    min-height: 180px;
+    transition: 0.2s;
+}
+
+.certification-card:hover {
+    border-color: #58a6ff;
+    transform: translateY(-3px);
+}
+
+.cert-logo {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.microsoft {
+    background: #f2f2f2;
+    color: #107c10;
+}
+
+.cisco {
+    background: #08243d;
+    color: #ffffff;
+}
+
+.certification-card h3 {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.certification-card p {
+    color: #8b949e;
+    font-size: 13px;
+}
+
+.issued {
+    margin-top: 5px;
+}
+
+.credential {
+    display: inline-block;
+    margin-top: 15px;
+    color: #58a6ff;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.credential:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.contact-section h2 span {
+    color: #58a6ff;
+}
+
+.contact-section p {
+    color: #8b949e;
+    font-size: 16px;
+}
+
+.contact-section .social-buttons {
+    justify-content: center;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    max-width: 1150px;
+    margin: auto;
+    border-top: 1px solid #21262d;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    color: #6e7681;
+    font-size: 12px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1000px) {
+    .nav-container nav {
+        display: none;
+    }
+
+    .hero-card {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .social-buttons {
+        justify-content: center;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .certification-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .hero-section {
+        padding-top: 30px;
+    }
+
+    .hero-card {
+        padding: 30px 22px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .hero-text h2 {
+        font-size: 17px;
+    }
+
+    .profile-photo {
+        width: 200px;
+        height: 200px;
+    }
+
+    .project-grid,
+    .skills-container {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-card {
+        flex-direction: column;
+    }
+
+    .education-card {
+        align-items: flex-start;
+    }
+
+    .current-badge {
+        display: none;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .linkedin-top {
+        display: none;
+    }
 }
