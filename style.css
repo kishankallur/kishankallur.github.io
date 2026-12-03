@@ -383,7 +383,6 @@ a {
 
 /* =========================================
    EDUCATION
-   GRID LAYOUT FOR DESKTOP
 ========================================= */
 
 #education .education-card {
@@ -394,13 +393,11 @@ a {
     justify-content: start !important;
     justify-items: stretch !important;
     column-gap: 25px !important;
-
     width: 100% !important;
     max-width: 100% !important;
     min-height: 145px;
     padding: 25px 30px;
     margin: 0 0 16px 0;
-
     text-align: left !important;
     background: #161b22;
     border: 1px solid #30363d;
@@ -415,19 +412,15 @@ a {
 #education .education-card > .education-logo {
     grid-column: 1 !important;
     grid-row: 1 !important;
-
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-
     width: 60px !important;
     height: 60px !important;
     min-width: 60px !important;
     max-width: 60px !important;
-
     margin: 0 !important;
     padding: 0 !important;
-
     overflow: hidden;
     border-radius: 10px;
     background: #eef2ff;
@@ -449,15 +442,12 @@ a {
 #education .education-card > .education-details {
     grid-column: 2 !important;
     grid-row: 1 !important;
-
     display: block !important;
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
-
     margin: 0 !important;
     padding: 0 !important;
-
     text-align: left !important;
     justify-self: stretch !important;
 }
@@ -529,25 +519,28 @@ a {
 }
 
 .cert-logo {
-    width: 48px;
-    height: 48px;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
     flex-shrink: 0;
-    border-radius: 8px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 20px;
-    font-weight: 800;
+    overflow: hidden;
 }
 
-.microsoft {
-    background: #f2f2f2;
-    color: #107c10;
+.cert-logo.microsoft,
+.cert-logo.cisco {
+    background: #ffffff;
 }
 
-.cisco {
-    background: #08243d;
-    color: #ffffff;
+.cert-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 7px;
 }
 
 .certification-card h3 {
@@ -674,6 +667,12 @@ a {
 
     #education .education-details h3 {
         font-size: 14px;
+    }
+
+    .cert-logo {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
     }
 
     .site-footer {
