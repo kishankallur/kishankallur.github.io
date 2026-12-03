@@ -148,6 +148,11 @@ a {
     border: 3px solid #58a6ff;
     box-shadow: 0 0 0 8px rgba(88, 166, 255, 0.08),
                 0 0 45px rgba(88, 166, 255, 0.20);
+    transition: 0.3s;
+}
+
+.profile-photo:hover {
+    transform: scale(1.03);
 }
 
 /* =========================================
@@ -164,6 +169,7 @@ a {
 .social-button {
     display: inline-flex;
     align-items: center;
+    gap: 8px;
     color: #f0f6fc;
     text-decoration: none;
     border: 1px solid #30363d;
@@ -178,6 +184,17 @@ a {
     color: #58a6ff;
     background: #161b22;
     transform: translateY(-2px);
+}
+
+.github-icon {
+    color: #f0f6fc;
+    font-size: 11px;
+}
+
+.linkedin-icon {
+    color: #58a6ff;
+    font-weight: 800;
+    font-size: 16px;
 }
 
 .resume-button {
@@ -203,11 +220,13 @@ a {
 }
 
 .section-label {
+    display: block;
     color: #79c0ff;
     font-family: monospace;
     font-size: 12px;
     letter-spacing: 2px;
     margin-bottom: 18px;
+    text-align: left;
 }
 
 /* =========================================
@@ -232,6 +251,7 @@ a {
 .project-card:hover {
     transform: translateY(-5px);
     border-color: #58a6ff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
 .project-number {
@@ -295,10 +315,15 @@ a {
     gap: 25px;
 }
 
+.experience-card:hover {
+    border-color: #58a6ff;
+}
+
 .experience-icon {
     width: 50px;
     height: 50px;
     min-width: 50px;
+    flex: 0 0 50px;
     border-radius: 10px;
     background: #f0f6fc;
     display: flex;
@@ -383,6 +408,7 @@ a {
 
 /* =========================================
    EDUCATION
+   DESKTOP + MOBILE ALIGNMENT FIX
 ========================================= */
 
 #education .education-card {
@@ -505,10 +531,18 @@ a {
    CERTIFICATIONS
 ========================================= */
 
+#certifications > .section-label {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    margin-bottom: 18px;
+}
+
 .certification-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 15px;
+    align-items: stretch;
 }
 
 .certification-card {
@@ -528,26 +562,18 @@ a {
     transform: translateY(-3px);
 }
 
-/* CERTIFICATION LOGO BOX */
-
 .cert-logo {
     width: 45px;
     height: 45px;
     min-width: 45px;
-    flex-shrink: 0;
+    flex: 0 0 45px;
     border-radius: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
     overflow: hidden;
-}
-
-.cert-logo.microsoft,
-.cert-logo.cisco {
     background: #ffffff;
 }
-
-/* CROPPED MICROSOFT AND CISCO LOGOS */
 
 .cert-logo img {
     display: block;
@@ -559,9 +585,15 @@ a {
     padding: 2px;
 }
 
+.certification-details {
+    flex: 1;
+    min-width: 0;
+}
+
 .certification-card h3 {
     font-size: 15px;
     line-height: 1.4;
+    margin-bottom: 3px;
 }
 
 .certification-card p {
@@ -687,12 +719,11 @@ a {
         font-size: 14px;
     }
 
-    /* SMALLER LOGOS ON MOBILE */
-
     .cert-logo {
         width: 40px;
         height: 40px;
         min-width: 40px;
+        flex-basis: 40px;
     }
 
     .cert-logo img {
