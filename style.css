@@ -528,7 +528,7 @@ a {
     transform: translateY(-3px);
 }
 
-/* SMALL CERTIFICATION LOGO BOX */
+/* CERTIFICATION LOGO BOX */
 
 .cert-logo {
     width: 45px;
@@ -547,7 +547,7 @@ a {
     background: #ffffff;
 }
 
-/* ACTUAL LOGO IMAGE */
+/* CROPPED MICROSOFT AND CISCO LOGOS */
 
 .cert-logo img {
     display: block;
@@ -687,7 +687,7 @@ a {
         font-size: 14px;
     }
 
-    /* Smaller certification logos on mobile */
+    /* SMALLER LOGOS ON MOBILE */
 
     .cert-logo {
         width: 40px;
