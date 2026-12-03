@@ -191,6 +191,18 @@ body {
     font-size: 16px;
 }
 
+.resume-button {
+    background: #2563eb;
+    border-color: #2563eb;
+    color: #ffffff;
+}
+
+.resume-button:hover {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
 /* =========================================
    PROFILE PHOTO
 ========================================= */
@@ -314,6 +326,7 @@ body {
     border-radius: 16px;
     padding: 28px;
     display: flex;
+    align-items: flex-start;
     gap: 25px;
 }
 
@@ -332,6 +345,18 @@ body {
     align-items: center;
     justify-content: center;
     overflow: hidden;
+}
+
+.experience-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 5px;
+}
+
+.experience-content {
+    min-width: 0;
 }
 
 .experience-content h2 {
@@ -402,33 +427,35 @@ body {
    EDUCATION
 ========================================= */
 
-.education-card {
+#education .education-card {
+    width: 100%;
+    max-width: 100%;
+    min-height: 150px;
+    box-sizing: border-box;
+
+    display: grid;
+    grid-template-columns: 60px minmax(0, 1fr);
+    align-items: center;
+    gap: 24px;
+
     background: #161b22;
     border: 1px solid #30363d;
     border-radius: 15px;
-    padding: 24px;
-    margin-bottom: 13px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+    padding: 25px 30px;
+    margin-bottom: 16px;
+    transition: 0.2s;
 }
 
-.education-card:hover {
+#education .education-card:hover {
     border-color: #58a6ff;
 }
 
-.education-main {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-}
-
 .education-logo {
-    width: 45px;
-    height: 45px;
-    min-width: 45px;
-    flex: 0 0 45px;
-    border-radius: 10px;
+    width: 60px;
+    height: 60px;
+    min-width: 60px;
+    flex: 0 0 60px;
+    border-radius: 12px;
     background: #eef2ff;
     display: flex;
     align-items: center;
@@ -440,38 +467,6 @@ body {
     background: #21262d;
 }
 
-.education-card h2 {
-    font-size: 18px;
-}
-
-.education-card h3 {
-    color: #9db5ce;
-    font-size: 15px;
-    font-weight: 500;
-}
-
-.education-card p {
-    color: #8b949e;
-    font-size: 14px;
-}
-
-.current-badge {
-    color: #79c0ff;
-    border: 1px solid #30363d;
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-}
-
-.education-card.secondary {
-    max-width: 800px;
-}
-
-/* =========================================
-   INSTITUTION LOGO IMAGES
-========================================= */
-
-.experience-icon img,
 .education-logo img {
     display: block;
     width: 100%;
@@ -480,6 +475,43 @@ body {
     max-height: 100%;
     object-fit: contain;
     padding: 5px;
+}
+
+.education-details {
+    min-width: 0;
+    text-align: left;
+}
+
+.education-details h2 {
+    font-size: 19px;
+    margin: 0 0 5px;
+}
+
+.education-details h3 {
+    color: #9db5ce;
+    font-size: 15px;
+    font-weight: 500;
+    margin: 0 0 5px;
+}
+
+.education-details p {
+    color: #8b949e;
+    font-size: 14px;
+    margin: 0 0 8px;
+}
+
+.current-badge {
+    display: inline-block;
+    color: #79c0ff;
+    border: 1px solid #30363d;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-top: 2px;
+}
+
+.education-details .tags {
+    margin-top: 10px;
 }
 
 /* =========================================
@@ -557,36 +589,6 @@ body {
 }
 
 /* =========================================
-   CONTACT
-========================================= */
-
-.contact-section {
-    max-width: 900px;
-    margin: auto;
-    padding: 100px 25px;
-    text-align: center;
-}
-
-.contact-section h2 {
-    font-size: 38px;
-    line-height: 1.2;
-    margin-bottom: 15px;
-}
-
-.contact-section h2 span {
-    color: #58a6ff;
-}
-
-.contact-section p {
-    color: #8b949e;
-    font-size: 16px;
-}
-
-.contact-section .social-buttons {
-    justify-content: center;
-}
-
-/* =========================================
    FOOTER
 ========================================= */
 
@@ -625,7 +627,7 @@ footer {
     }
 
     .project-grid {
-        grid-template-columns: 1fr 1fr;
+        grid-template-columns: repeat(2, 1fr);
     }
 
     .certification-grid {
@@ -664,12 +666,30 @@ footer {
         flex-direction: column;
     }
 
-    .education-card {
-        align-items: flex-start;
+    #education .education-card {
+        grid-template-columns: 48px minmax(0, 1fr);
+        gap: 15px;
+        min-height: 120px;
+        padding: 20px 15px;
     }
 
-    .current-badge {
-        display: none;
+    #education .education-logo {
+        width: 48px;
+        height: 48px;
+        min-width: 48px;
+        flex-basis: 48px;
+    }
+
+    #education .education-details h2 {
+        font-size: 16px;
+    }
+
+    #education .education-details h3 {
+        font-size: 14px;
+    }
+
+    #education .current-badge {
+        display: inline-block;
     }
 
     footer {
